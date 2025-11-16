@@ -50,6 +50,34 @@ No entanto, devemos seguir alguns critérios:
 
 * Sempre que puder use variáveis locais, basta colocar a palavra chave `local` antes.
 
+> Note que ao atribuirmos um novo valor a uma variável já existente, o valor antigo se perde e o novo fica em seu lugar!
+
+Podemos atribuir vários valores na mesma linha:
+```lua
+
+local a, b, c = 1, 2, 3;
+imprima(a); //--> saída: 1
+imprima(b); //--> saída: 2
+imprima(c); //--> saída: 3
+
+//--> recebendo vários retornos de uma função:
+local pasta, nome, ext = sis.nome_arquivo("C:\\User\\conf.bat");
+imprima(pasta); //--> saída: C:\User\
+imprima(nome);  //--> saída: conf
+imprima(ext);  //--> saída: bat
+
+//--> se tiver mais variáveis do que valores, as variáveis que sobram ficam nulo:
+local x, y, z = 1, 2;
+imprima(x);//--> 1
+imprima(y);//--> 2
+imprima(z); //--> nulo
+
+//--> se houver mais valores que variáveis, os valores sobrando se perdem:
+local a, b = 1, 2, 3; //--> 3 se perdeu
+imprima(a, b); //--> 1   2
+
+```
+
 
 ***
 
