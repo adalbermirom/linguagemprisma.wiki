@@ -267,7 +267,7 @@ Este primeiro exemplo foi o modo simples, existem outros modos do comando para.
 Não se preocupe, veremos todos eles com calma, você dominará cada um aos poucos.
 
 
-#### Adicionando o terceiro parâmetro no comando para, o incremento:
+#### Adicionando um incremento ao comando `para`
 
 
 As vezes você pode querer que a repetição seja de 2 em 2 em vez de 1 em 1.
@@ -311,4 +311,100 @@ fim
 ```
 
 > Note que usamos o sinal de menos para o decremento. O valor do decremento foi -1, isto é, diminui 1 de i a cada repetição, mas poderia ser outro valor como -2, -3 ou -10, para diminuir 2, 3 ou 10 de i a cada repetição, isso depende do propósito do programa e do programador.
+
+
+***
+### Comando `para` no modo especial (genérico)
+
+
+Trata-se de um modo bem específico de uso do comando `para` em que usamos iteradores especiais (funções de incrementos que percorrem algum tipo de dado em sequência).
+
+Primeiro modo, lendo os índices de uma tabela:
+
+Estrutura básica – `para var_indice , var_valor em ipares( matriz ) inicio … código … fim`
+
+```lua
+//-- Declarando uma tabela, lembre-se que em prisma 
+//-- o primeiro elemento é o índice 1 e não zero como nas outras linguagens  
+ 
+local tab = { "amarelo", "azul", "branco",
+            "cinza" , "marrom" , "verde",
+           "vermelho" };
+//a tabela pode ser feita em várias linhas!
+ 
+para indice, valor em ipares(tab) inicio
+      imprima (  indice ,  '=' , valor );//--imprime o índice e o valor correspondente
+fim
+```
+
+> Note que indice e valor são variáveis locais que receberão valores da tabela a cada repetição. A função ipares() retorna uma função iteradora que percorre os índices e valores de uma tabela em Prisma.
+
+> Note também que não usamos a vírgula no cabeçalho do comando `para`, em vez disso, usamos a palavra reservada `em`.
+
+> ipares vem de índice pares.
+
+
+Este exemplo do `para` genérico funciona muito bem em tabelas que possuem apenas índices numéricos.
+
+Mas não funciona quando o índice é um campo, por exemplo, tab [ 'nome' ] = 'Amanda'; 
+
+No exemplo acima não imprimiria Amanda, somente as chaves numéricas.
+
+Não se preocupe! Para isso temos outra função: o `pares`. Simples, não é?
+
+veja:
+
+estrutura básica – `para chave , valor em pares (tabela) inicio …comandos … fim`
+
+```lua
+//-- exemplo do uso da função pares() no comando 'para' genérico:
+ 
+local dados = { 12, 123, 1234, nome = "Amanda",
+          idade = 23 , telefone = '65 xxxx-xxxx',
+          12345 };
+dados.novocampo = "novocampo";
+ 
+para chave, valor em pares ( dados ) inicio
+    imprima ( chave , valor ); //-- imprimirá cada campo e valor da tabela criada acima
+fim
+```
+
+> Note que a tabela criada no exemplo acima é mista, ou seja, possui valores indexados de forma numérica e pares de campo com valor, ainda incluímos um novo campo depois da criação da tabela dados.
+
+> Veja que a atribuição de chave/valor na função pares() vai na ordem de índices numéricos ( na sequência 1-2-3 …) para depois os campos. Estes são impressos na sequência de criação.
+
+Nós podemos criar também nossas próprias funções iteradoras, um exemplo do ipares customizado:
+
+```lua
+funcao itens(t)
+    //-- verificando se é tabela:
+    se tipo(t) <> 'tabela' entao
+        erro('Espera-se tabela em vez de: '..tipo(t));
+    fim
+    
+    local idx = 1; //-- este valor vai ser capturado pela função iter.
+    local funcao iter()
+        local valor = t[idx];
+        idx = idx + 1; //incrementa idx para pegar o próximo valor.
+        retorne valor;
+    fim
+    
+    retorne iter;//-- retornamos a função iteradora
+fim
+
+local frutas = {'maçã', 'limão', 'manga', 'morango', 'pêssego'};
+para val em itens(frutas) inicio
+    imprima(val);
+fim
+
+```
+
+> A função itens() é uma função geradora, pois ela cria e retorna uma outra função interna.
+
+> A função iter() retornada pela função itens() é uma função de fecho (closure), ela captura as variáveis locais do escopo onde ela está.
+
+> A variável local capturada pela função de fecho (closure) é chamada de upvalue (um valor do escopo acima).
+
+
+
 
