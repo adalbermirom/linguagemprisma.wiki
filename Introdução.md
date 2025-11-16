@@ -52,7 +52,9 @@ Prisma é diferente, ela possui um mecanismo de interpretação, isto é, há o 
 
 O interpretador pode ser chamado da seguinte forma por linha de comando: `prisma programa_prisma.prisma`. Na sequência temos o carregamento do arquivo fonte chamado `programa.prisma` que é convertido internamente para byte-codes (códigos em bytes) e após isso é executado. Pode-se, ainda, compilar o código-fonte do programa prisma para byte-codes usando o prismac, seu modo de chamar é: `prismac -o programa_compilado.pric programa_fonte.prisma`, será gerado um arquivo binário chamado programa_compilado.pric.
 
-#### Mas o que é código-fonte? 
+#### Mas, afinal, o que é código-fonte? 
+
+`É o arquivo texto que contém as frases dos comandos do programa`
 
 Simples, todo programa em linguagem de alto-nível é escrito, isto é, o programa é feito em frases, geralmente frases no imperativo, por exemplo: `escreva"ola", x = leia ( ); ig.feche ( );`.
 
