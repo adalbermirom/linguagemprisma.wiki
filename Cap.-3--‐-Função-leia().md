@@ -1,4 +1,4 @@
-# Unidade I - Função leia()
+# Função leia()
 
 A função leia() serve para receber caracteres digitados pelo usuário no terminal.
 
