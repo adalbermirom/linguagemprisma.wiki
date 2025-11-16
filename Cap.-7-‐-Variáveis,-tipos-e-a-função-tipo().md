@@ -79,7 +79,7 @@ nome = leia();
 imprima('Olá, ' .. nome);
 ```
 
-## Variáveis: Global
+## Variáveis globais
 
 Quando iniciamos uma variável sem usar a palavra `local`, ela é automaticamente definida como variável `global`.
 
@@ -90,6 +90,8 @@ Exemplo: `_MINHA_GLOBAL = -12;` agora ela pode ser usada em qualquer parte do pr
 Como vimos anteriormente, é uma boa prática usar variáveis locais: `local conteudo = ...`
 
 Use variáveis globais somente se souber o que está fazendo e realmente precise.
+
+ > Por convenção usamos variáveis globais com letras maiúsculas: `_VERSAO` `TEMPO_MAX` `QTD_VIDAS`.
 
 
 
