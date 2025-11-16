@@ -324,7 +324,7 @@ imprima ( tipo(falso) ); //-- > booleano
 local a = 1;
 local b = 2;
 local c = a > b;
-imprima(c, tipo(c)); //--> booleano    falso
+imprima(c, tipo(c)); //--> falso    booleano
 ``
 
 ***
