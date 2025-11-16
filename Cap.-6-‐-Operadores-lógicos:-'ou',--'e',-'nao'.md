@@ -127,7 +127,7 @@ fim
 
  
 
-O operador lógico ‘nao’ é unário isto é não exige dois valores para a operação, apenas um, antecedendo-o.
+O operador lógico `nao` é unário, não exige dois valores para a operação, apenas um, antecedendo-o: `nao var`
 
 Este operador retorna o oposto do valor:
 
