@@ -56,7 +56,7 @@ imprima( x ) ; //--> saída: falso;
 ```
  
 
-** O ou pode ser usado em testes de condições com o comando ‘se’ que veremos mais adiante, veja:**
+ *O ou pode ser usado em testes de condições com o comando ‘se’ que veremos mais adiante, veja:*
 
 ```lua
  local a = 1 ; b = 3;
