@@ -39,7 +39,7 @@ Note que devemos usar a palavra-chave tal como ela se apresenta, exemplo: `se` e
 Prisma é case sensitive, ou seja, diferencia maiúsculas de minúsculas.
 
 
-Palavras reservadas e funções são coisas diferentes! As palavras são fixas e imutáveis, a não ser,que se modifique a própria linguagem.
+Palavras reservadas e funções são coisas diferentes! As palavras são fixas e imutáveis, a não ser que se modifique a própria linguagem.
 
 Já as funções podem ser criadas modificadas e atribuídas. 
 
