@@ -8,13 +8,13 @@ Prisma é uma linguagem de programação interpretada com comandos em português
 #### Hello world em Prisma:
 
 ```lua
-    //olá mundo em Prisma:
+    //----- olá mundo em Prisma:
     imprima('Olá mundo em Prisma!');
 ```
 
 #### Usando a função main() versão Prisma:
 ```lua
-//isto é um comentário:
+//--isto é um comentário:
 funcao principal(args)
     imprima("Olá mundo em Prisma!");
     retorne 0;
@@ -27,7 +27,7 @@ fim
         retorne a+b;
     fim
     local res = soma(2, 10);
-    imprima(res); // --> 12
+    imprima(res); //-------> 12
 ```
 
 #### Veja um exemplo de leitura de arquivo:
@@ -37,13 +37,13 @@ fim
 local funcao leia_arquivo(nome_arq)
     local a, erro_arq = es.abra(nome_arq, 'leiturabin');
     se nao a entao 
-        retorne falso, erro_arq; //é possível retornar mais de um valor!
+        retorne falso, erro_arq; //----- é possível retornar mais de um valor!
     fim
-    local txt = a:leia('*t');//lê todo o conteúdo do arquivo de uma só vez.
-    a:feche();//fechando o arqivo aberto.
+    local txt = a:leia('*t');//----- lê todo o conteúdo do arquivo de uma só vez.
+    a:feche();//----- fechando o arqivo aberto.
     retorne txt;
 fim
-se nao args[1] entao //não há argumentos.
+se nao args[1] entao //----- não há argumentos.
     imprima('Use: leia_arquivo arquivo');    
 fim
     
@@ -52,7 +52,7 @@ se nao conteudo entao
     erro(erro_arq);
 fim
 
-imprima(conteudo);//imprime o conteúdo do arquivo aberto.
+imprima(conteudo);//----- imprime o conteúdo do arquivo aberto.
 ```
 
 #### Exemplo de fatorial:
@@ -66,7 +66,7 @@ funcao fatorial(n)
   fim
 fim
 
-imprima( fatorial(9) ); //--> 362880
+imprima( fatorial(9) ); //-------> 362880
 ```
 
 #### Exemplo de fibonacci:
