@@ -1,0 +1,57 @@
+Ao trabalharmos com uma linguagem de programação, devemos saber quais são os tipos de dados suportados, isto é, que dados podem ser usados nesta linguagem. 
+
+Já vimos dois tipos de dados nos primeiros programas, o tipo string `"texto entre aspas"` e o tipo número `2048` por exemplo.
+
+## Variáveis
+
+Variáveis são nomes criados pelo programador para representar um dado dentro da linguagem. 
+
+Geralmente a variável representa o endereço na memória do valor atribuído.
+
+Exemplo: 
+```lua
+local x = 10;
+imprima(x);
+```
+> Perceba que `x` recebe o valor de 10.
+
+> Ao usar a variável `x` como argumento na função `imprima`, o valor `10` é mostrado na tela e não a palavra x.
+
+Esse processo de guardar um valor em uma variável é chamado de atribuição.
+
+Podemos alterar o valor, durante a execução do programa:
+```lua
+    local n = 1;
+    n = n + 10; //--> agora n é 11 ( n é igual ao valor atual de n: 1 mais 10 = 11 )
+    n = 1000 - 1000; //--> n é 0;
+```
+O nome `variável` vem do fato dela poder `variar` seu valor.
+
+Quando não podemos mudar o valor de uma variável, ela é chamada de constante em outras linguagens.
+
+Prisma não tem constante, tudo é variável, a não ser que usemos metatabelas, mas isso é bem avançado, conteúdo futuro.
+
+
+### Regras para declarar uma variável
+
+Uma variável pode ser criada com qualquer nome que não seja uma palavra reservada.
+
+No entanto, devemos seguir alguns critérios:
+
+* Nunca inicie com um número, exemplo: ` 1x = 2` dá erro. 
+
+* Pode iniciar por Underline (sublinhado) ou letra: `_ARQ_ = "test.txt";`, `total_custos = 125;`, `mes4 = "abril"`
+
+* Escolha nomes que façam sentido, exemplo: `custo_total = 1900.00;`
+
+* Para nomes compostos, pode usar este estilo: `nome_cliente = "João";` ou `nomeCliente = "João";`
+
+* Cuidado com conflitos na hora de escolher um nome de variável. Por exemplo, a variável global _VERSAO já existe, se você usar este nome vai apagar o valor original.
+
+* Sempre que puder use variáveis locais, basta colocar a palavra chave `local` antes.
+
+
+
+
+
+
