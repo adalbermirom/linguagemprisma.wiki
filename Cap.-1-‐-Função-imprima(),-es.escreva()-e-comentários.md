@@ -1,6 +1,3 @@
-# Unidade I – Introdução à linguagem
-
-
  
 ## Cap. 1 – Primeiro programa: função imprima(), função es.escreva() e comentários
 
