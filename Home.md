@@ -1,5 +1,8 @@
 ## Prisma - a fantástica linguagem de programação
 
+![prisma-logo](https://linguagemprisma.br4.biz/blog/wp-content/uploads/2015/08/logo_prisma148.png)
+
+
 Prisma é uma linguagem de programação interpretada com comandos em português do Brasil. Ela pode ser muito útil para aprendizagem de iniciantes em cursos de programação, ou, mesmo para ser usada profissionalmente, visto que possui características das linguagens mais atuais, como Python, Ruby, Perl, etc.
 ### Exemplos:
 #### Hello world em Prisma:
