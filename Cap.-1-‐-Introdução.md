@@ -22,7 +22,7 @@ Este manual básico é dirigido tanto a iniciantes, quem nunca programou, quanto
 
  
 
-#### É um conjunto que inclui:
+É um conjunto que inclui:
 
 * linguagem de programação e suas regras;
 
@@ -32,7 +32,7 @@ Este manual básico é dirigido tanto a iniciantes, quem nunca programou, quanto
 
 
 
-### Vejamos cada item anterior:
+Vejamos cada item anterior:
 
 #### Linguagem de programação e suas regras:
 
