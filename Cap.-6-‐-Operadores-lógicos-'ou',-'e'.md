@@ -1,5 +1,7 @@
 
-*Em especial, dê uma atenção ao operadores lógicos, verá o quanto será recompensador, pois problemas complexos serão facilmente resolvidos com o uso de um operador lógico, ok!*
+Em especial, dê uma atenção ao operadores lógicos, verá o quanto será recompensador, pois problemas complexos serão facilmente resolvidos com o uso de um operador lógico, ok!
+
+***
 
 ## Operador lógico `ou`
 
@@ -51,8 +53,6 @@ Se você testar vários valores e um for falso e o restante for nulo, então fal
  
 imprima( x ) ; //--> saída: falso;
 
-
-
 ```
  
 
@@ -67,6 +67,8 @@ imprima( x ) ; //--> saída: falso;
      imprima("Nem a, nem b é maior que zero \n");
  fim
 ```
+
+***
 
 
 ## Operador lógico `e`
@@ -117,6 +119,7 @@ fim
 ```
 
 
+***
 
 
 
