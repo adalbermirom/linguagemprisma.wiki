@@ -25,6 +25,9 @@ Podemos alterar o valor, durante a execução do programa:
     n = n + 10; //--> agora n é 11 ( n é igual ao valor atual de n: 1 mais 10 = 11 )
     n = 1000 - 1000; //--> n é 0;
 ```
+
+> Note que ao atribuirmos um novo valor a uma variável já existente, o valor antigo se perde e o novo fica em seu lugar!
+
 O nome `variável` vem do fato dela poder `variar` seu valor.
 
 Quando não podemos mudar o valor de uma variável, ela é chamada de constante em outras linguagens.
@@ -50,7 +53,7 @@ No entanto, devemos seguir alguns critérios:
 
 * Sempre que puder use variáveis locais, basta colocar a palavra chave `local` antes.
 
-> Note que ao atribuirmos um novo valor a uma variável já existente, o valor antigo se perde e o novo fica em seu lugar!
+
 
 Podemos atribuir vários valores na mesma linha:
 ```lua
@@ -66,13 +69,13 @@ imprima(pasta); //--> saída: C:\User\
 imprima(nome);  //--> saída: conf
 imprima(ext);  //--> saída: bat
 
-//--> se tiver mais variáveis do que valores, as variáveis que sobram ficam nulo:
+//--> se tiver mais variáveis do que valores, as variáveis que sobram ficam com valor nulo:
 local x, y, z = 1, 2;
 imprima(x);//--> 1
 imprima(y);//--> 2
 imprima(z); //--> nulo
 
-//--> se houver mais valores que variáveis, os valores sobrando se perdem:
+//--> se houver mais valores que variáveis, os valores a mais se perdem:
 local a, b = 1, 2, 3; //--> 3 se perdeu
 imprima(a, b); //--> 1   2
 
