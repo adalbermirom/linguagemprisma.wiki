@@ -78,7 +78,6 @@ São muito úteis para testes de condições, retornam verdadeiro ou falso.
    local x = 10;
     se x < 0 entao
         imprima('X é menor que zero!');
-
     senaose x == 0 entao
         imprima('X é igual a zero!');
     senao
