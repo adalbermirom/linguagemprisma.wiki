@@ -5,29 +5,29 @@ São palavras que são interpretadas como comandos da própria linguagem, não p
 #### Veja abaixo a versão em português e em inglês:
 
 ```
-    "e", //and
-    "quebre", //break
-    "inicio", //do
-    "senao", //else
-    "senaose",//elseif",
-    "fim", // "end",
-    "falso", // "false",
-    "para" , // "for",
-    "funcao" , // "function",
-    "vapara", // "goto",
-    "se", //   "if",
-    "em", //  "in",
-    "local", // "local",
-    "nulo", // "nil",
-    "nao", // "not",
-    "ou", // "or",
-    "repita", //  "repeat",
-    "retorne", //  "return",
-    "entao", // "then",
-    "verdadeiro", // "true",
-    "ate", // "until",
-    "enquanto" , // "while",
-    "este" // this / self
+ e	-->	and
+quebre	-->	break
+inicio	-->	do
+senao	-->	else
+senaose	-->	elseif
+fim	-->	end
+falso	-->	false
+para	-->	for
+funcao	-->	function
+vapara	-->	goto
+se	-->	if
+em	-->	in
+local	-->	local
+nulo	-->	nil
+nao	-->	not
+ou	-->	or
+repita	-->	repeat
+retorne	-->	return
+entao	-->	then
+verdadeiro	-->	true
+ate	-->	until
+enquanto	-->	while
+este	-->	this/self
 ```
  
 > Nas versões mais atuais de Prisma, é possível usar acentuação: não, função, senão, senãose, até, etc.
