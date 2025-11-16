@@ -140,11 +140,13 @@ fim
 
 Lógico que em algumas situações será preciso usar muitos `se` e `senaose` em sequência.
 
-Imagina um processar os argumentos de linha de comando:
+Imagina processar os argumentos de linha de comando:
 
 ```lua
 se nao args[1] entao //-- não há argumentos passados na linha do terminal.
     imprima('Faltou argumentos');
+    imprima('Use: prog op [arquivo]');
+    imprima('Em que op pode ser:\n --v : versão\n --h : ajuda\n --x : processar o arquivo');
     sis.saia(1);
 fim
 
@@ -161,6 +163,50 @@ senao
 fim
 
 ```
+
+### Comando `enquanto`
+
+ 
+Repete um bloco enquanto o retorno da condição for verdadeiro, sua estrutura básica é:
+```
+enquanto condição inicio
+
+….código …..
+
+fim
+```
+Exemplo:
+
+```lua
+local teste = ""; //--string vazia
+cont =  1;
+enquanto teste <> 's' inicio //--enquanto 'teste' for diferente de 's' o laço continua
+    imprima ("Digite s para sair, ou tecle enter para continuar " , cont  );
+    cont = cont + 1; //-- acrescenta 1 no valor atual de cont
+    teste = leia (); //--lê os dados digitados pelo usuário e armazena em teste
+fim
+```
+ 
+Usando o comando quebre:
+
+Se preferir você pode fazer um laço enquanto infinito e controlar a repetição por dentro do laço usando o quebre:
+
+```lua
+ local teste = ""
+ 
+ cont =  1;
+ 
+ enquanto verdadeiro inicio //--o laço é infinito já que verdadeiro é sempre verdadeiro
+
+   imprima ("Digite s para sair, ou tecle enter para continuar " , cont  );
+   cont = cont + 1;
+   teste = leia ( );                
+   se teste == 's' entao  //--aqui fazemos o controle do laço de repetição
+       quebre; //--este comando quebra o laço, o faz parar.
+   fim; 
+fim
+``
+> Ao usar quebre o laço é interrompido imediatamente.
 
 
 
