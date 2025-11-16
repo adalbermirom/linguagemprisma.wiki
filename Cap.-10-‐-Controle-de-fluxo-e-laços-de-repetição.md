@@ -1,8 +1,4 @@
 
-## se, enquanto, repita, para
-
- 
-
 Ao escrever um programa podemos querer que ele tome decisões, por exemplo, fechar se o usuário digitar `S` ou executar repetidas vezes uma função até chegar ao fim de um arquivo.
 
 Enfim, para isso existem os laços de controle e repetição. 
@@ -208,6 +204,111 @@ fim
 ```
 > Ao usar quebre o laço é interrompido imediatamente.
 
+### Comando repita
 
+Seu funcionamento é semelhante ao enquanto, repete um bloco até que a condição seja verdadeira.
 
+Sua estrutura básica é:
+`repita …. comando … ate condicao`
+
+Exemplo:
+```lua
+local teste = "";
  
+x = 1;
+ 
+repita
+    imprima( "Digite s para sair ou aperte enter para continuar" , x );
+    teste = leia ( );
+    x = x + 1;
+ate teste == 's'; 
+//-- quando teste for igual a 's' o laço é interrompido
+```
+
+Outro exemplo imprimindo de 1 a 1000:
+
+```lua
+local n = 1;
+repita
+    imprima ( n );
+    n = n + 1;
+ate n == 1000; //--imprime de 1 até 1000 e para a repetição
+```
+
+> O `repita` garante que ao menos uma vez o laço será executado, pois a condição está no final.
+
+***
+
+### Comando `para` (numérico)
+
+Este modelo de `para` é chamado de numérico porque consiste na repetição de um número inicial até um número final.
+
+Nele é preestabelecido o número de repetições no próprio cabeçalho do comando. 
+
+Para entender melhor veja:
+
+Estrutura básica: `para var_inicial, var_final inicio ….comandos …. fim`
+
+Exemplo:
+```lua
+ para i = 1 , 1000 inicio
+    imprima ( i );
+ fim
+```
+
+Veja que o comando em si é bem simples, leia o exemplo acima da seguinte forma:
+
+Para o valor inicial de i que é 1 incremente até chegar ao valor 1000 ;
+
+> Note que i é uma variável local ao bloco do comando para, poderia ser um nome de sua escolha (desde que válido, lembre-se das regras ao declarar uma variável em Prisma), exemplo: `para cont = 1 , 1000 inicio …código… fim;`
+
+Este primeiro exemplo foi o modo simples, existem outros modos do comando para. 
+
+Não se preocupe, veremos todos eles com calma, você dominará cada um aos poucos.
+
+
+#### Adicionando o terceiro parâmetro no comando para, o incremento:
+
+
+As vezes você pode querer que a repetição seja de 2 em 2 em vez de 1 em 1.
+
+Neste caso devemos usar um terceiro parâmetro no comando para, o incremento. Ele foi omitido no primeiro exemplo. 
+
+Veja:
+
+Estrutura básica – `para var_inicial , var_final , incremento inicio …comandos… fim`
+
+```lua 
+para i = 1 , 100 , 2 inicio
+    imprima ( i );
+fim
+```
+> O número 2 é o tipo de incremento que significa o acréscimo de 2 ao valor de i a cada repetição, teremos então na execução: 1 3 5 … e assim por diante sempre somando 2 . 
+
+> Poderia ser outro número de sua preferência, por exemplo se quisesse contar de 10 em 10 deveria usar 10 no lugar de 2.
+
+> Note que ao omitir o terceiro parâmetro o valor padrão é 1.
+
+> Nunca use o sinal de mais `+` para o incremento, ou gerará erro! 
+
+> Veja que os exemplos do comando para aqui são simples, apenas imprimem o valor do incremento a cada repetição, mas você pode adaptar e colocar qualquer comando válido no bloco de repetição.
+
+> Visto que o comando para é muito poderoso em determinadas tarefas, veremos mais adiante.
+
+
+#### Determinando um decremento ao `para`
+
+
+Em algumas situações você vai preferir que o comando `para` inicie em um valor alto, 100 por exemplo, e diminua até chegar ao valor mínimo: 1 ou 0, por exemplo.
+
+Veja:
+
+Estrutura básica – `para valor_maximo, valor_minimo , decremento inicio … código … fim`
+```lua
+para i = 100 , 1 , -1 inicio
+      imprima ( i );
+fim
+```
+
+> Note que usamos o sinal de menos para o decremento. O valor do decremento foi -1, isto é, diminui 1 de i a cada repetição, mas poderia ser outro valor como -2, -3 ou -10, para diminuir 2, 3 ou 10 de i a cada repetição, isso depende do propósito do programa e do programador.
+
