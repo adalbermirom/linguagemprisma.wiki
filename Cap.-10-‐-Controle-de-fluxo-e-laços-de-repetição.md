@@ -189,7 +189,7 @@ fim
  
 Usando o comando quebre:
 
-Se preferir você pode fazer um laço enquanto infinito e controlar a repetição por dentro do laço usando o quebre:
+Se preferir você pode fazer um laço enquanto infinito e controlar a repetição por dentro do laço usando o `quebre`:
 
 ```lua
  local teste = ""
@@ -205,7 +205,7 @@ Se preferir você pode fazer um laço enquanto infinito e controlar a repetiçã
        quebre; //--este comando quebra o laço, o faz parar.
    fim; 
 fim
-``
+```
 > Ao usar quebre o laço é interrompido imediatamente.
 
 
