@@ -18,6 +18,19 @@ Não se preocupe veremos com mais calma esse operador.
 
 ***
 
+## Operador de tamanho \#
+
+Este operador serve para retornar o tamanho de strings e tabelas.
+
+```lua
+local s = 'abc';
+local tab = {1,2,3,4,5,6};
+imprima( #s); //--> 3
+imprima( #tab); //--> 6
+```
+
+***
+
 # Operadores relacionais:
 
 São muito úteis para testes de condições, retornam verdadeiro ou falso.
