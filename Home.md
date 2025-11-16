@@ -57,7 +57,7 @@ imprima(conteudo);//----- imprime o conteúdo do arquivo aberto.
 
 #### Exemplo de fatorial:
 ```lua
-//exemplo de fatorial
+//--exemplo de fatorial
 funcao fatorial(n)
   se n == 0 entao
     retorne 1
