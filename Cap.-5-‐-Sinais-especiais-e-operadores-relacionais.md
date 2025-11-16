@@ -72,5 +72,21 @@ São muito úteis para testes de condições, retornam verdadeiro ou falso.
     imprima( 20 > 10 ); //--> verdadeiro
 ```
 
+## Veja um exemplo de lógica condicional usando os operadores relacionais:
 
+```lua
+   local x = 10;
+    se x < 0 entao
+        imprima('X é menor que zero!');
+
+    senaose x == 0 entao
+        imprima('X é igual a zero!');
+    senao
+        imprima('X é maior que zero!');
+    fim
+```
+
+> Observe que usamos o se, o senão e o senãose para criar uma lógica condicional em nosso exemplo.
+
+> Se você mudar o valor de x, mudará também qual frase será mostrada dependendo de qual valor colocar em x.
 
