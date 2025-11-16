@@ -56,7 +56,7 @@ O interpretador pode ser chamado da seguinte forma por linha de comando: `prisma
 
 Simples, todo programa em linguagem de alto-nível é escrito, isto é, o programa é feito em frases, geralmente frases no imperativo, por exemplo: `escreva"ola", x = leia ( ); ig.feche ( );`.
 
-Estas frases devem seguir as regras da linguagem. Portanto o código fonte é o arquivo texto que contém as frases dos comandos do programa que se quer fazer. O prismac converte esse texto para código byte, isto é, as instruções (frases) são traduzidas para zeros e uns cuja organização pode ser compreendida e interpretada pelo prisma ( o interpretador ).
+Estas frases devem seguir as regras da linguagem. Portanto o código fonte é o arquivo texto que contém as frases dos comandos do programa que se quer fazer. O prismac converte esse texto para código byte, isto é, as instruções (frases) são traduzidas para zeros e uns, cuja organização pode ser compreendida e interpretada pelo prisma ( o interpretador ).
 
 Enfim, o interpretador é o que torna a execução de um programa prisma possível, sem ele não há como executar os programas feitos nesta linguagem. Várias outras linguagens são assim, podemos citar Python, C#, Java, Ruby, Lua, Lisp, Php entre outras. O fato de uma linguagem ser interpretada garante algumas vantagens e perde outras, perde principalmente no uso da memória e velocidade, mas ganha em portabilidade e simplicidade na criação dos programas.
 
