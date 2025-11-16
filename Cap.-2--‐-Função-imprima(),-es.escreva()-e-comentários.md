@@ -1,21 +1,19 @@
  
-## Cap. 1 – Primeiro programa: função imprima(), função es.escreva() e comentários
-
- 
 
 `Caso não tenha instalado prisma, vá até a página:`
 [Github](https://github.com/adalbermirom/linguagemprisma.git)
 
  
 
-### Para começar vamos precisar de:
+Para começar vamos precisar de:
+
 * um editor de texto simples;
 * Runtime Prisma instalado;
 
 Você pode usar o editor de sua preferência: Geany, Visual Code, Sublime, NotePad++, ou outro. 
 
 
-*Para o seu editor reconhecer a sintaxe da linguagem Prisma é preciso um arquivo de configuração. Atualmente, eu tenho para o Geany, aplicativos baseados no Gtksourceview, e Visual Code.*
+ *Para o seu editor reconhecer a sintaxe da linguagem Prisma é preciso um arquivo de configuração. Atualmente, eu tenho para o Geany, aplicativos baseados no Gtksourceview, e Visual Code.*
 
 
 Para o Geany, vá na pasta "install_utils/geany".
@@ -27,28 +25,29 @@ Outros arquivos de highlighting serão disponibilizados em breve. Você, também
 ***
 
 
-### Função imprima()
+## Função imprima()
 
 Abra seu gerenciador de arquivos, crie uma pasta específica para os exemplos no diretório home ou em documentos. Pode ser `programas`.
 
 
-#### Crie um novo arquivo com o nome de `ola.prisma`, abra no editor e digite o seguinte comando dentro:
+Crie um novo arquivo com o nome de `ola.prisma`, abra no editor e digite o seguinte comando dentro:
 
 ```lua
  imprima  "Ola mundo em linguagem Prisma!";
 ```
 
-#### Abra o terminal na mesma pasta onde está o exemplo e ditige:
+Abra o terminal na mesma pasta onde está o exemplo e ditige:
 `prisma ola.prisma` 
 
-#### Saída: 
+Saída: 
 `Ola mundo em linguagem Prisma!`
  
 
-*Uma única linha aqui, já é um programa, que mostra a mensagem na janela do terminal ou cmd do Windows.*
+ *Uma única linha aqui, já é um programa, que mostra a mensagem na janela do terminal ou cmd do Windows.*
 
 ***
-#### Vejamos
+
+Vejamos
 
 * Você acabou de aprender uma função: `imprima` que serve para mostrar valores na tela do terminal.
 
@@ -60,7 +59,7 @@ Abra seu gerenciador de arquivos, crie uma pasta específica para os exemplos no
 
  
 
-#### A função imprima dispensa o uso dos parênteses:
+A função imprima dispensa o uso dos parênteses:
 
 * Quando o único argumento for uma string.
 
@@ -69,14 +68,14 @@ Abra seu gerenciador de arquivos, crie uma pasta específica para os exemplos no
 *Veremos sobre strings e tabelas com mais detalhes futuramente.*
 
 
-#### Reescreva o comando anterior da seguinte forma:
+Reescreva o comando anterior da seguinte forma:
 
 ```lua
 imprima ("Ola mundo em Prisma!"); //--> execute e veja que o resultado será o mesmo.
 ```
  
 
-#### Tente agora:
+Tente agora:
 ```lua
 imprima ( "Ola mundo \n em \n Prisma" );
 
@@ -92,10 +91,10 @@ O `\n` é chamado de caractere de escape nova linha.
 Quando há um desses dentro de uma string, ele não é impresso, em vez disso o texto vai para linha seguinte. 
 
 
-#### Há diversos caracteres de escape, vejamos quais são eles:
+Há diversos caracteres de escape, vejamos quais são eles:
 
  
-##### Sequências de escape em Prisma:
+## Sequências de escape em Prisma:
 
 `\a` – campainha (dá certo só no Windows):
 ```lua
@@ -155,7 +154,9 @@ es.escreva'\"aspas duplas\"\n\n';
 ```lua
 es.escreva("usando barras: \\ entre barras \\ \n\n");
 ```
-#### Escape da tabela ASCII (0-255)
+
+Escape da tabela ASCII (0-255)
+
  `\nnn`  (preencha com zero à esquerda se tiver menos de 3 digitos)
 
 ```lua
@@ -163,7 +164,7 @@ es.escreva"Usando tabela ASCII: \065\066\067\n\n";
 ```
 *Obs. o código do escape é em decimal não em octal!*
 
-#### Tabela ASCII em hexa decimal: 
+Tabela ASCII em hexa decimal: 
 `\xhh`
 ```lua
 es.escreva"Usando tabela ASCII em hexa: \x41\x42\x43\n\n";
@@ -173,17 +174,17 @@ es.escreva"Usando tabela ASCII em hexa: \x41\x42\x43\n\n";
 ***
 
 
-### Função es.escreva()
+## Função es.escreva()
 
 Você deve ter notado que usamos a função es.escreva() nos exemplos acima.
 
-##### Ela é muito parecida com o imprima, mas há algumas diferenças:
+Ela é muito parecida com o imprima, mas há algumas diferenças:
 
 * Ela imprime a mensagem e o cursor fica na mesma linha.
 * Ela aceita vários argumentos, mas não insere espaços entre eles ao imprimir, diferente do imprima.
 * Esta função fica dentro da biblioteca padrão de entrada/saída `es`, por isso devemos usar es.escreva() e não somente escreva();
  
-##### Exemplo:
+Exemplo:
 ```lua
 es.escreva('Ola ', 'mundo ', 'em ', 'Prisma!');
 ```
@@ -199,16 +200,18 @@ es.escreva ( 5 ); //-->saída: 5
 
 ***
 
-### Comentários
+## Comentários
 
 Muitas vezes queremos escrever algumas dicas dentro do código fonte, essas dicas não podem ser interpretadas como comandos.
 
-#### Use duas barras '//' para comentários de uma linha.
+Use duas barras '//' para comentários de uma linha.
+
 ```lua
 //tudo o que estiver aqui até o final da linha será ignorado pelo compilador/interpretador!
 imprima(sis.nome); //--> saída 'linux' ou 'win64', depende do sistema. Isso é um comentário!
 ```
-#### Use `/*` para abrir e `*/` para fechar um comentário de várias linhas:
+
+Use `/*` para abrir e `*/` para fechar um comentário de várias linhas:
 
 ```lua
 /* Este é um 
@@ -218,7 +221,7 @@ várias linha!
 imprima("Fim");
 ```
 
-#### Os comentários estilo Lua são suportados também por Prisma:
+Os comentários estilo Lua são suportados também por Prisma:
 
 * `--` linha única.
 * `--[[  ]]` para várias linhas.`
@@ -240,5 +243,66 @@ imprima("Fim");
 ]==]
 
 ```
+
+## Função principal()
+
+A função principal é especial. 
+
+Ela é chamada automaticamente pelo interpretador Prisma, recebendo um argumento: a lista de argumentos passada no terminal.
+
+Nos exemplos simples,  não vamos usá-la para simplificar o entendimento.
+
+Mas em programas grandes é importante o seu uso, pois fica melhor organizado o código.
+
+Veja:
+
+```lua
+função principal(arg)
+    imprima(arg[0]); //-->saída é o nome do próprio programa
+fim
+
+```
+
+Usando funções após a principal()
+```lua
+
+local soma, sub, mul, div, resto; //--> declare antes da principal como local e implemente após ela.
+
+função principal (arg)
+    local ret = soma (1, 2);
+    imprima(ret); //--> saída: 3
+
+    imprima (sub(5, 3)); //--> saída: 2
+    imprima (mul(2, 3)); //--> saída: 6
+    imprima (div(10, 2)); //--> saída: 5
+    imprima (div(7, 2)); //--> saída: 3.5
+    imprima (resto(7,2)); //--> saída: 1;
+fim
+
+funcao soma(a, b)
+    retorne a + b;
+fim
+
+funcao sub(a, b)
+    retorne a - b;
+fim
+
+funcao mul(a, b)
+    retorne a * b;
+fim
+
+funcao div(a, b)
+    retorne a / b;
+fim
+
+funcao resto(a, b)
+    retorne a % b;
+fim
+
+
+
+```
+
+
 
 
