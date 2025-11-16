@@ -143,15 +143,15 @@ local x = nao y;
 imprima( x ); //--> saída: falso;
 
 
-imprima ( nao nulo ); //saída - verdadeiro;
+imprima ( nao nulo ); //--> saída: verdadeiro;
  
-imprima( nao falso ); //saída - verdadeiro;
+imprima( nao falso ); //--> saída: verdadeiro;
  
-imprima ( nao verdadeiro ); //saída - falso;
+imprima ( nao verdadeiro ); //--> saída: falso;
  
 local a = 1;
  
-imprima ( nao a ); //saída - falso;
+imprima ( nao a ); //--> saída: falso;
 
 ```
 
