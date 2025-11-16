@@ -48,9 +48,16 @@ Definidos teoricamente os aspectos da linguagem, basta criar um meio de fazê-la
 
 Diversas linguagens possuem como mecanismo de execução a compilação do código-fonte para código nativo do processador.
 
-Prisma é diferente, ela possui um mecanismo de interpretação, isto é, há o programa feito em C que interpreta os comandos do código-fonte, gerando código-byte que a máquina virtual prisma irá executar. 
+Prisma é diferente, ela possui um mecanismo de interpretação. Há o programa feito em C que interpreta os comandos do código-fonte, gerando código-byte que a máquina virtual prisma irá executar. No interpretador Prisma estão embutidas as funções básicas e a biblioteca padrão.
 
-O interpretador pode ser chamado da seguinte forma por linha de comando: `prisma programa_prisma.prisma`. Na sequência temos o carregamento do arquivo fonte chamado `programa.prisma` que é convertido internamente para byte-codes (códigos em bytes) e após isso é executado. Pode-se, ainda, compilar o código-fonte do programa prisma para byte-codes usando o prismac, seu modo de chamar é: `prismac -o programa_compilado.pric programa_fonte.prisma`, será gerado um arquivo binário chamado programa_compilado.pric.
+Para executar o interpretador, use: `prisma programa_prisma.prisma`. 
+
+Na sequência temos o carregamento do arquivo fonte chamado `programa.prisma` que é convertido internamente para byte-codes (códigos em bytes) e após isso é executado. 
+
+Podemos compilar o código-fonte para byte-codes usando o prismac: `prismac -o programa_compilado.pric programa_fonte.prisma`
+
+Será gerado um arquivo binário chamado programa_compilado.pric.
+
 
 #### Mas, afinal, o que é código-fonte? 
 
