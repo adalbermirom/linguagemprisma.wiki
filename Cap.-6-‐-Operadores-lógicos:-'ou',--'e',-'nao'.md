@@ -35,7 +35,7 @@ imprima ( x );
 ```
 
 * T não é válido, então o teste passa para B.
-* B não é válido, o teste para para "Eu sou válido"
+* B não é válido, o teste passa para "Eu sou válido"
 * "Eu sou válido" é um valor válido logo x vai ser igual a "Eu sou válido"
 
 > Um valor válido é qualquer valor diferente de falso e nulo. 
