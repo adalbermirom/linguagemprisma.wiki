@@ -56,7 +56,7 @@ O interpretador pode ser chamado da seguinte forma por linha de comando: `prisma
 
 `É o arquivo texto que contém as frases dos comandos do programa`
 
-Simples, todo programa em linguagem de alto-nível é escrito, isto é, o programa é feito em frases, geralmente frases no imperativo, por exemplo: `escreva"ola", x = leia ( ); ig.feche ( );`.
+Todo programa em linguagem de alto-nível é escrito, isto é, o programa é feito em frases, geralmente frases no imperativo, por exemplo: `escreva"ola", x = leia ( ); ig.feche ( );`.
 
 Estas frases devem seguir as regras da linguagem. Portanto o código fonte é o arquivo texto que contém as frases dos comandos do programa que se quer fazer. O prismac converte esse texto para código byte, isto é, as instruções (frases) são traduzidas para zeros e uns, cuja organização pode ser compreendida e interpretada pelo prisma ( o interpretador ).
 
