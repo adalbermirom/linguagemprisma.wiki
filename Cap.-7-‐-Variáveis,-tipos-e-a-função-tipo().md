@@ -51,6 +51,46 @@ No entanto, devemos seguir alguns critérios:
 * Sempre que puder use variáveis locais, basta colocar a palavra chave `local` antes.
 
 
+***
+
+Variáveis em Prisma não possuem tipos fixos, são tipadas dinamicamente.
+
+Não é necessário declarar qual tipo uma variável irá armazenar, como é feito em C por exemplo: `int x = 12;`.
+
+Basta inicializá-la, exemplo:
+
+```lua
+local x = 12;  //--> x é um número
+x = 3.333333 ; //--> outro número
+x = "uma frase qualquer" ; //--> uma string
+x = {}; //--> uma tabela.
+```
+Observe que a variável `x` trocou de valor várias vezes, e cada valor com um tipo diferente.
+
+Você pode declarar uma variável `local` sem atribuir um valor e só atribuir mais tarde.
+
+O valor dela será nulo antes de receber um valor válido:
+```lua
+local nome;
+imprima(nome); //--> nulo
+
+imprima('Digite seu nome:');
+nome = leia();
+imprima('Olá, ' .. nome);
+```
+
+## Variáveis: Global
+
+Quando iniciamos uma variável sem usar a palavra `local`, ela é automaticamente definida como variável `global`.
+
+Isso quer dizer que ela pode ser usada em qualquer parte do programa, mesmo em uma biblioteca externa.
+
+Exemplo: `_MINHA_GLOBAL = -12;` agora ela pode ser usada em qualquer parte do programa durante a execução.
+
+Como vimos anteriormente, é uma boa prática usar variáveis locais: `local conteudo = ...`
+
+Use variáveis globais somente se souber o que está fazendo e realmente precise.
+
 
 
 
